@@ -1,0 +1,39 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Pytest cache
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Test reports
+reports/
+allure-results/
+allure-report/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Local database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Candidate personal profile
+config/profile.json
