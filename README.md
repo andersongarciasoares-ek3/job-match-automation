@@ -321,28 +321,34 @@ Latest verified local execution:
 | 100   | Approved        | ✅ PASSED |
 | 101   | Invalid         | ✅ PASSED |
 
+### 🧪 Execution Summary
+
+```text
+=========================
+10 passed in 0.06s
+=========================
+```
+
 **Total Tests:** 10
 
-**Pass Rate:** 100%
+**Passed:** 10
 
-**Testing Techniques:**
+**Failed:** 0
+
+**Pass Rate:** 100% (10 of 10 scenarios)
+
+#### 🛡️ Testing Techniques
 
 - Boundary Value Analysis
 - Equivalence Partitioning
 - Acceptance Testing
-
-- # Regression Testing
-    # 5 passed in 0.05s
-
-```
-
-**Pass Rate: 100% (5 of 5 scenarios)**
+- Regression Testing
 
 ---
 
 ## 🛡️ Quality Engineering Practices
 
-### Currently applied
+#### Currently applied
 
 - Business rule validation
 - BDD acceptance scenarios
