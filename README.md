@@ -447,4 +447,3 @@ continuous learning and engineering best practices._
 🚀 Job Match Automation | 2026
 
 </div>
-```
