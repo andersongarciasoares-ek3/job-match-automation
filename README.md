@@ -12,7 +12,7 @@ business rules and intelligent matching._
 ![BDD](https://img.shields.io/badge/BDD-Gherkin-23A455?style=for-the-badge&logo=cucumber&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-![Tests](https://img.shields.io/badge/Tests-5_Passed-brightgreen?style=flat-square)
+![Tests](https://img.shields.io/badge/Tests-10_Passed-brightgreen?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-In_Development-yellow?style=flat-square)
 ![Matching](https://img.shields.io/badge/Matching-70%25_or_higher-blueviolet?style=flat-square)
 
@@ -130,8 +130,10 @@ architecture and quality engineering.
 
 | Compatibility Score | Result      |
 | ------------------- | ----------- |
-| 70% or higher       | ✅ Approved |
-| Below 70%           | ❌ Rejected |
+| Below 0%            | ⚠️ Invalid  |
+| 0% to below 70%     | ❌ Rejected |
+| 70% to 100%         | ✅ Approved |
+| Above 100%          | ⚠️ Invalid  |
 
 ### User Story
 
@@ -143,9 +145,10 @@ architecture and quality engineering.
 
 ### Acceptance Criteria
 
-- A compatibility score of 70% must be approved.
-- Scores above 70% must be approved.
-- Scores below 70% must be rejected.
+- Scores must be between 0 and 100.
+- Valid scores of 70 or higher must be approved.
+- Valid scores below 70 must be rejected.
+- Scores outside the valid range must return invalid.
 
 ---
 
@@ -305,27 +308,47 @@ Feature: Job matching
 
 Latest verified local execution:
 
-| Test Case          | Expected Result | Status    |
-| ------------------ | --------------- | --------- |
-| 100% compatibility | Approved        | ✅ PASSED |
-| 85% compatibility  | Approved        | ✅ PASSED |
-| 70% compatibility  | Approved        | ✅ PASSED |
-| 69% compatibility  | Rejected        | ✅ PASSED |
-| 0% compatibility   | Rejected        | ✅ PASSED |
+| Score | Expected Result | Status    |
+| ----- | --------------- | --------- |
+| -1    | Invalid         | ✅ PASSED |
+| 0     | Rejected        | ✅ PASSED |
+| 1     | Rejected        | ✅ PASSED |
+| 69    | Rejected        | ✅ PASSED |
+| 70    | Approved        | ✅ PASSED |
+| 71    | Approved        | ✅ PASSED |
+| 85    | Approved        | ✅ PASSED |
+| 99    | Approved        | ✅ PASSED |
+| 100   | Approved        | ✅ PASSED |
+| 101   | Invalid         | ✅ PASSED |
+
+### 🧪 Execution Summary
 
 ```text
 =========================
-5 passed in 0.05s
+10 passed in 0.06s
 =========================
 ```
 
-**Pass Rate: 100% (5 of 5 scenarios)**
+**Total Tests:** 10
+
+**Passed:** 10
+
+**Failed:** 0
+
+**Pass Rate:** 100% (10 of 10 scenarios)
+
+#### 🛡️ Testing Techniques
+
+- Boundary Value Analysis
+- Equivalence Partitioning
+- Acceptance Testing
+- Regression Testing
 
 ---
 
 ## 🛡️ Quality Engineering Practices
 
-### Currently applied
+#### Currently applied
 
 - Business rule validation
 - BDD acceptance scenarios
