@@ -16,7 +16,7 @@ Feature: Job matching
       | 0     | rejected |
       | 1     | rejected |
       | 69    | rejected |
-      | 70    | rejected |
+      | 70    | approved |
       | 71    | approved |
       | 85    | approved |
       | 99    | approved |
